@@ -1,50 +1,274 @@
-<link rel="stylesheet" href="./style.css">
-🧠 BrainArena
-Challenges My progress
-⭐ 0 XP B
-YOUR DAILY BRAIN WORKOUT
-Ready to give
-your brain a playground?
-Small challenges. Big ideas. Train your thinking one game at a time.
 
-Explore challenges →
-🎯 No pressure. Learn something new every day.
-💡 Think!
-🧠
-🚀 Level up!
-✦✧
-⭐
-TOTAL XP0
-🔥
-DAY STREAK0 days
-🏆
-SOLVED0 challenges
-🎮
-YOUR LEVELStarter
-PICK YOUR PLAYGROUND
-Choose a challenge
-Choose a card and test your thinking ✨
-🧩PATTERNS & REASONING Logic LabSpot patterns and solve brain teasers. 5 questions↗ 🌍EVERYDAY THINKING Real World ArenaMake smart choices in real-life situations. 5 questions↗ ⚡TECH & ENGINEERING Tech QuestExplore science, circuits and technology. 5 questions↗
-📅
-TODAY'S SPECIAL
-Daily Brain Boost
-A quick challenge to wake up your curiosity.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BrainArena — think, solve and level up with playful daily challenges.">
+  <title>BrainArena | Think. Solve. Level Up.</title>
 
-Play today's challenge →
-YOUR JOURNEY
-Progress that feels good
-CURRENT LEVEL
-Starter 🌱
-0 XP
-Your first adventure starts here!100 XP to next level
-💜Curiosity is your superpower.
-Every attempt teaches you something. Keep exploring!
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 
-🧠BrainArenaMade for curious minds. Keep thinking! ✨
-×
-LOGIC LABQUESTION 1 / 5
-🧩
-Your challenge goes here
-Choose the best answer.
+  <link rel="stylesheet" href="./style.css">
+</head>
 
-⭐ Correct answer = 20 XPCheck answer
+<body>
+  <div class="background-shape shape-one"></div>
+  <div class="background-shape shape-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="BrainArena home">
+      <span class="brand-icon">🧠</span>
+      <span>Brain<span class="brand-highlight">Arena</span></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#challenges">Challenges</a>
+      <a href="#progress">My progress</a>
+    </nav>
+
+    <div class="top-stats">
+      <span class="stat-pill">⭐ <strong id="header-xp">0</strong> XP</span>
+      <span class="avatar" id="avatar">B</span>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">
+          <span class="pulse-dot"></span>
+          YOUR DAILY BRAIN WORKOUT
+        </div>
+
+        <h1>
+          Ready to give<br>
+          your brain a <span class="gradient-text">playground?</span>
+        </h1>
+
+        <p>Small challenges. Big ideas. Train your thinking one game at a time.</p>
+
+        <a class="primary-button" href="#challenges">
+          Explore challenges <span>→</span>
+        </a>
+
+        <div class="hero-note">
+          🎯 No pressure. Learn something new every day.
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="BrainArena mascot illustration">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="float-card float-card-top">💡 Think!</div>
+        <div class="mascot">🧠</div>
+        <div class="float-card float-card-bottom">🚀 Level up!</div>
+        <span class="spark spark-one">✦</span>
+        <span class="spark spark-two">✧</span>
+      </div>
+    </section>
+
+    <section class="quick-stats" aria-label="Your statistics">
+
+      <article class="quick-stat xp-card">
+        <span class="quick-icon">⭐</span>
+        <div>
+          <span class="stat-label">TOTAL XP</span>
+          <strong id="total-xp">0</strong>
+        </div>
+      </article>
+
+      <article class="quick-stat streak-card">
+        <span class="quick-icon">🔥</span>
+        <div>
+          <span class="stat-label">DAY STREAK</span>
+          <strong id="streak">0 days</strong>
+        </div>
+      </article>
+
+      <article class="quick-stat solved-card">
+        <span class="quick-icon">🏆</span>
+        <div>
+          <span class="stat-label">SOLVED</span>
+          <strong id="solved">0 challenges</strong>
+        </div>
+      </article>
+
+      <article class="quick-stat level-card">
+        <span class="quick-icon">🎮</span>
+        <div>
+          <span class="stat-label">YOUR LEVEL</span>
+          <strong id="level">Starter</strong>
+        </div>
+      </article>
+
+    </section>
+
+    <section class="section-heading" id="challenges">
+      <div>
+        <span class="section-kicker">PICK YOUR PLAYGROUND</span>
+        <h2>Choose a challenge</h2>
+      </div>
+      <span class="section-side-note">
+        Choose a card and test your thinking ✨
+      </span>
+    </section>
+
+    <section class="challenge-grid">
+
+      <button class="challenge-card logic-card" data-category="logic">
+        <span class="card-emoji">🧩</span>
+        <span class="card-tag">PATTERNS & REASONING</span>
+        <strong>Logic Lab</strong>
+        <span class="card-description">
+          Spot patterns and solve brain teasers.
+        </span>
+        <span class="card-bottom">
+          <span>5 questions</span>
+          <span class="card-arrow">↗</span>
+        </span>
+      </button>
+
+      <button class="challenge-card real-card" data-category="real">
+        <span class="card-emoji">🌍</span>
+        <span class="card-tag">EVERYDAY THINKING</span>
+        <strong>Real World Arena</strong>
+        <span class="card-description">
+          Make smart choices in real-life situations.
+        </span>
+        <span class="card-bottom">
+          <span>5 questions</span>
+          <span class="card-arrow">↗</span>
+        </span>
+      </button>
+
+      <button class="challenge-card tech-card" data-category="tech">
+        <span class="card-emoji">⚡</span>
+        <span class="card-tag">TECH & ENGINEERING</span>
+        <strong>Tech Quest</strong>
+        <span class="card-description">
+          Explore science, circuits and technology.
+        </span>
+        <span class="card-bottom">
+          <span>5 questions</span>
+          <span class="card-arrow">↗</span>
+        </span>
+      </button>
+
+    </section>
+
+    <section class="daily-banner">
+      <div class="daily-icon">📅</div>
+
+      <div class="daily-copy">
+        <span class="section-kicker">TODAY'S SPECIAL</span>
+        <h3>Daily Brain Boost</h3>
+        <p>A quick challenge to wake up your curiosity.</p>
+      </div>
+
+      <button class="secondary-button" id="daily-button">
+        Play today's challenge →
+      </button>
+    </section>
+
+    <section class="progress-section" id="progress">
+
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">YOUR JOURNEY</span>
+          <h2>Progress that feels good</h2>
+        </div>
+      </div>
+
+      <div class="progress-panel">
+
+        <div class="progress-main">
+          <div class="level-row">
+            <div>
+              <span class="stat-label">CURRENT LEVEL</span>
+              <h3 id="progress-level">Starter 🌱</h3>
+            </div>
+
+            <span class="xp-total">
+              <strong id="progress-xp">0</strong> XP
+            </span>
+          </div>
+
+          <div class="progress-track">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+
+          <div class="progress-caption">
+            <span id="progress-message">
+              Your first adventure starts here!
+            </span>
+            <span id="next-level">100 XP to next level</span>
+          </div>
+        </div>
+
+        <div class="progress-tip">
+          <span>💜</span>
+          <strong>Curiosity is your superpower.</strong>
+          <p>Every attempt teaches you something. Keep exploring!</p>
+        </div>
+
+      </div>
+    </section>
+
+    <footer>
+      <a class="brand footer-brand" href="#">
+        <span class="brand-icon">🧠</span>
+        <span>Brain<span class="brand-highlight">Arena</span></span>
+      </a>
+      <span>Made for curious minds. Keep thinking! ✨</span>
+    </footer>
+
+  </main>
+
+  <div class="modal-backdrop" id="quiz-modal" aria-hidden="true">
+
+    <section class="quiz-modal" role="dialog" aria-modal="true" aria-labelledby="quiz-title">
+
+      <button class="close-button" id="close-modal" aria-label="Close challenge">
+        ×
+      </button>
+
+      <div class="quiz-topline">
+        <span id="quiz-category">LOGIC LAB</span>
+        <span id="question-count">QUESTION 1 / 5</span>
+      </div>
+
+      <div class="quiz-progress">
+        <div id="quiz-progress-fill"></div>
+      </div>
+
+      <div class="question-emoji" id="question-emoji">🧩</div>
+
+      <h2 id="quiz-title">Your challenge goes here</h2>
+
+      <p class="question-hint" id="question-hint">
+        Choose the best answer.
+      </p>
+
+      <div class="answer-list" id="answer-list"></div>
+
+      <div class="feedback" id="feedback" aria-live="polite"></div>
+
+      <div class="quiz-actions">
+        <span id="points-note">⭐ Correct answer = 20 XP</span>
+        <button class="primary-button" id="next-button" disabled>
+          Check answer
+        </button>
+      </div>
+
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
